@@ -35,5 +35,3 @@ public class Startup
     return new AutofacServiceProvider(this.ApplicationContainer);
   }
 }
-
-https://www.strathweb.com/2016/03/the-subtle-perils-of-controller-dependency-injection-in-asp-net-core-mvc/
